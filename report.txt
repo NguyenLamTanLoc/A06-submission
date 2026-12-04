@@ -1,0 +1,18 @@
+Sai sót trong báo cáo nháp:
+- Báo cáo cộng tất cả 50 dòng dữ liệu, trong đó có cả đơn chưa COMPLETED, trùng lặp,
+  thiếu số tiền, số âm và tiền tệ EUR.
+- Báo cáo cộng trực tiếp amount nhưng không quy đổi USD sang VND theo tỷ giá 24.600.
+
+Báo cáo đã kiểm tra:
+- Có 50 dòng dữ liệu (không tính header), 20 đơn hợp lệ và 30 dòng bị loại.
+- Doanh thu hợp lệ = 9.849.600 VND.
+- Khách hàng có doanh thu cao nhất: C07 với 2.529.600 VND.
+- Không thể xác định lợi nhuận hoặc phân bổ ngân sách vì chưa có chi phí vốn,
+  chi phí vận hành, thuế và chi tiêu khác.
+- Cần bổ sung dữ liệu chi phí lợi nhuận, biên lợi nhuận, chi phí vận hành,
+  ngân sách khuyến mãi, hoàn tiền và mục tiêu kinh doanh.
+
+Cách đối chiếu:
+- Sử dụng quy tắc loại trùng/lỗi theo thứ tự ưu tiên của đề.
+- Kiểm tra: 20 dòng clean + 30 dòng excluded = 50 dòng dữ liệu trong orders.csv.
+- Tổng doanh thu theo revenue_by_customer bằng tổng doanh thu trong summary.json và tổng revenue_vnd cũng bằng 9.849.600 VND.

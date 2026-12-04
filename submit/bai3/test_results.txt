@@ -1,0 +1,11 @@
+test_stdin_and_file_keep_processing (test_cases_v2.TestCli.test_stdin_and_file_keep_processing) ... ok
+test_boundaries (test_cases_v2.TestRules.test_boundaries) ... ok
+test_extra_fields_ignored (test_cases_v2.TestRules.test_extra_fields_ignored) ... ok
+test_invalid (test_cases_v2.TestRules.test_invalid) ... ok
+test_max_shipping (test_cases_v2.TestRules.test_max_shipping) ... ok
+test_eligible_equals_subtotal (test_cases_v2.TestSameAsV1.test_eligible_equals_subtotal) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.124s
+
+OK
